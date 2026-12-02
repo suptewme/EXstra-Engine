@@ -1,0 +1,22 @@
+PROPRIETARY SOURCE-AVAILABLE ENGINE LICENSE
+
+Copyright (c) [Year] [Your Name / Studio Name]. All rights reserved.
+
+1. GRANT OF RIGHTS
+Subject to the terms and conditions of this License, the Copyright Holder grants you a non-exclusive, non-transferable, revocable, royalty-free license to:
+a) View and inspect the Source Code of the Software for educational, debugging, and reference purposes.
+b) Compile and run the Software locally solely for the purpose of testing, identifying bugs, and developing third-party plugins, extensions, or add-ons ("Plugins") that interact with the Software via its official plugin interfaces.
+c) Submit bug reports, patches, and pull requests ("Contributions") directly to the official repository of the Copyright Holder.
+
+2. RESTRICTIONS
+You are strictly prohibited from:
+a) Modifying, adapting, translating, or creating derivative works of the Software itself (including renaming, rebranding, or redistributing modified versions of the engine).
+b) Distributing, sublicensing, selling, leasing, or publicly hosting copies of the Software or its Source Code, in whole or in part, outside of temporary forks created strictly for submitting Pull Requests to the official repository.
+c) Using the Software's Source Code, in whole or in part, to build a competing game engine, framework, or standalone software product.
+
+3. PLUGINS AND CONTRIBUTIONS
+a) Plugins: Any standalone Plugins created by you that do not contain substantial portions of the Software's Source Code remain your property and may be licensed under terms of your choice.
+b) Contributions: By submitting a Contribution (such as a bug fix or pull request) to the official repository, you grant the Copyright Holder a perpetual, irrevocable, worldwide, royalty-free license to use, modify, reproduce, and distribute your Contribution as part of the Software under any license terms chosen by the Copyright Holder.
+
+4. DISCLAIMER OF WARRANTY
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM, OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE SOFTWARE.
